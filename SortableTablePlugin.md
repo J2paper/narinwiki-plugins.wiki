@@ -7,6 +7,6 @@
 * inspired by Mediawiki sortable class of wikitable, using jquery.tablesorter.js
 
 # 사용예
-* ![](http://narinwiki-plugins.googlecode.com/hg/sortableTable_20120107.png)
+* ![](https://cloud.githubusercontent.com/assets/357086/10185740/45951586-6786-11e5-96ba-8b63d4c24d5d.png)
 
 * 원래 플러그인에서 제공하는, shift키를 이용한 복수 정렬(클릭순에 따른 정렬우선순위) 가능
